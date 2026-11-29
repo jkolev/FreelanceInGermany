@@ -30,7 +30,7 @@ Status: `to write` · `draft` · `review` · `live`
 | 21 | Deductible expenses for freelancers | taxes | `deductible-expenses-for-freelancers` | cluster | Accounting software | live |
 | 22 | Do you need a tax advisor? Costs and finding an English-speaking one | taxes | `tax-advisor` | cluster | Tax advisor leads | live |
 | 23 | Best tax software in English for freelancers | taxes | `tax-software` | comparison | Tax software | to write |
-| 24 | Which insurance does a freelancer in Germany need? | insurance | `which-insurance` | pillar | Insurance affiliates | to write |
+| 24 | Which insurance does a freelancer in Germany need? | insurance | `which-insurance` | pillar | Insurance affiliates | live |
 | 25 | Liability insurance for freelancers: personal and professional | insurance | `liability` | comparison | Insurance affiliates | to write |
 | 26 | Disability insurance for freelancers (Berufsunfähigkeit) | insurance | `disability` | cluster | Broker referrals | to write |
 | 27 | Pension options for freelancers: public, Rürup and private | insurance | `pension` | cluster | Pension product affiliates | to write |

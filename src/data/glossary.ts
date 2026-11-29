@@ -127,6 +127,17 @@ export const glossary: Record<string, GlossaryEntry> = {
   Niederlassungserlaubnis: { en: 'settlement permit: permanent residence in Germany' },
   Chancenkarte: { en: 'opportunity card: a residence permit for looking for work, which does not allow self-employment' },
   'Blaue Karte EU': { en: 'EU Blue Card, a residence permit for highly qualified employees' },
+  Rentenversicherung: { en: 'public pension insurance' },
+  Statusfeststellungsverfahren: { en: 'status procedure at the German pension insurance that decides whether you are self-employed or an employee' },
+  Altersvorsorgedepot: { en: 'state-supported pension savings account, available from 2027, also for self-employed people' },
+  Versorgungswerk: { en: 'professional pension scheme for regulated professions such as doctors, lawyers and architects' },
+  Erwerbsminderungsrente: { en: 'state disability pension, mainly for people who paid compulsory pension contributions' },
+  Berufsunfähigkeitsversicherung: { en: 'private occupational disability insurance that pays a monthly amount if you can no longer work in your profession' },
+  Berufshaftpflicht: { en: 'professional liability insurance for financial losses caused by mistakes in your work' },
+  Betriebshaftpflicht: { en: 'business liability insurance for injury and property damage caused in your business' },
+  Privathaftpflicht: { en: 'personal liability insurance for damage you cause in your private life' },
+  Berufsgenossenschaft: { en: 'employers’ liability insurance association that runs statutory accident insurance' },
+  Rechtsschutzversicherung: { en: 'legal expenses insurance' },
 };
 
 export const glossaryId = (term: string) =>

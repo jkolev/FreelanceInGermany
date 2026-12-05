@@ -29,7 +29,7 @@ Status: `to write` · `draft` · `review` · `live`
 | 20 | Tax prepayments: why they arrive and how to lower them | taxes | `tax-prepayments` | tool | Tax software | live |
 | 21 | Deductible expenses for freelancers | taxes | `deductible-expenses-for-freelancers` | cluster | Accounting software | live |
 | 22 | Do you need a tax advisor? Costs and finding an English-speaking one | taxes | `tax-advisor` | cluster | Tax advisor leads | live |
-| 23 | Best tax software in English for freelancers | taxes | `tax-software` | comparison | Tax software | to write |
+| 23 | Best tax software in English for freelancers | taxes | `tax-software` | comparison | Tax software | live |
 | 24 | Which insurance does a freelancer in Germany need? | insurance | `which-insurance` | pillar | Insurance affiliates | live |
 | 25 | Liability insurance for freelancers: personal and professional | insurance | `liability` | comparison | Insurance affiliates | to write |
 | 26 | Disability insurance for freelancers (Berufsunfähigkeit) | insurance | `disability` | cluster | Broker referrals | to write |

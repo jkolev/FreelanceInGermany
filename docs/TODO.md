@@ -86,6 +86,7 @@ Check DIP (dip.bundestag.de) for each. If a bill passed, check the final text, b
   - [ ] N26 Business — `banking/business-bank-accounts`
   - [ ] sevdesk — `taxes/accounting-software`
   - [ ] Sorted — `taxes/accounting-software`
+  - [ ] Taxfix, Wundertax, WISO Steuer, smartsteuer — `taxes/tax-software`
   - [ ] Optional, for the "Other options" section: Holvi, FYRST, Revolut Business, Wise Business
   - [ ] Feather (insurance) — `health-insurance/public-vs-private` (`/go/feather` still points to the plain homepage)
 - [ ] **Newsletter**: choose a provider and set `newsletterAction` in `src/data/site.ts` (the signup is hidden until

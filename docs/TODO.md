@@ -29,6 +29,10 @@ Check DIP (dip.bundestag.de) for each. If a bill passed, check the final text, b
   - [ ] `freelancer-numbers.mdx` (last paragraph) and `taxes/tax-prepayments.mdx` (FAQ and section on interest).
 - [ ] **Founders' monthly VAT returns** (§ 18 (2) S. 6 UStG): check whether the suspension was extended past 2026.
   - [ ] `taxes/vat-returns.mdx` (Callout), `taxes/freelancer-taxes.mdx`, `freelancer-numbers.mdx` (Callout).
+- [ ] **Compulsory pension insurance for new self-employed people** (BMAS draft "Erstes ASK-Umsetzungsgesetz" of
+      27 November 2026; cabinet planned for 9 or 16 December). Check the cabinet decision and the bill text: start date,
+      protection for existing freelancers, exceptions. Update `insurance/pension.mdx` (Callout),
+      `insurance/which-insurance.mdx` (pension section), and consider `start/become-a-freelancer.mdx`.
 - [ ] **Pension contribution rate 2027**: confirm 18.6% (Beitragssatzverordnung). If it changes, recalculate every
       pension amount in `freelancer-numbers.mdx`.
 - [ ] **Insurers' own additional rates** for 2027 (most announce in December): check the example insurers named in

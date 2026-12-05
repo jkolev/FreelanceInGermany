@@ -138,6 +138,7 @@ export const glossary: Record<string, GlossaryEntry> = {
   Privathaftpflicht: { en: 'personal liability insurance for damage you cause in your private life' },
   Berufsgenossenschaft: { en: 'employers’ liability insurance association that runs statutory accident insurance' },
   Rechtsschutzversicherung: { en: 'legal expenses insurance' },
+  Entgeltpunkt: { en: 'pension point: a year of contributions on the average salary earns one point' },
 };
 
 export const glossaryId = (term: string) =>

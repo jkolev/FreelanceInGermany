@@ -32,7 +32,7 @@ Status: `to write` · `draft` · `review` · `live`
 | 23 | Best tax software in English for freelancers | taxes | `tax-software` | comparison | Tax software | live |
 | 24 | Which insurance does a freelancer in Germany need? | insurance | `which-insurance` | pillar | Insurance affiliates | live |
 | 25 | Liability insurance for freelancers: personal and professional | insurance | `liability` | comparison | Insurance affiliates | to write |
-| 26 | Disability insurance for freelancers (Berufsunfähigkeit) | insurance | `disability` | cluster | Broker referrals | to write |
+| 26 | Disability insurance for freelancers (Berufsunfähigkeit) | insurance | `disability` | cluster | Broker referrals | live |
 | 27 | Pension options for freelancers: public, Rürup and private | insurance | `pension` | cluster | Pension product affiliates | live |
 | 28 | Mandatory pension insurance for some self-employed (teachers, coaches) | insurance | `mandatory-pension` | cluster | Insurance affiliates | to write |
 | 29 | Getting paid by international clients: the cheapest options | banking | `international-payments` | comparison | Money transfer affiliates | to write |

@@ -139,6 +139,15 @@ export const glossary: Record<string, GlossaryEntry> = {
   Berufsgenossenschaft: { en: 'employers’ liability insurance association that runs statutory accident insurance' },
   Rechtsschutzversicherung: { en: 'legal expenses insurance' },
   Entgeltpunkt: { en: 'pension point: a year of contributions on the average salary earns one point' },
+  Renteninformation: { en: 'yearly letter from the German pension insurance showing your pension entitlements' },
+  Verbraucherzentrale: { en: 'consumer advice centre, an independent, publicly funded advice service in each state' },
+  Erwerbsunfähigkeitsversicherung: { en: 'earning-capacity insurance: pays only if you can no longer work in any job' },
+  Grundfähigkeitsversicherung: { en: 'basic-abilities insurance: pays if you lose an ability listed in the contract, such as walking or seeing' },
+  Gesundheitsfragen: { en: 'health questions an insurer asks before accepting you' },
+  'anonyme Risikovoranfrage': { en: 'anonymous inquiry to insurers, sent by a broker, to see whether they would accept you' },
+  'abstrakte Verweisung': { en: 'abstract referral: the insurer points you to a different job you could still do, instead of paying' },
+  Nachversicherungsgarantie: { en: 'option to raise your cover later without new health questions' },
+  Versicherungsmakler: { en: 'insurance broker who compares several insurers and is usually paid by commission' },
 };
 
 export const glossaryId = (term: string) =>

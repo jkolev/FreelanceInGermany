@@ -13,6 +13,7 @@ Static Astro site with Tailwind, MDX articles and a small Cloudflare Worker for 
 | `npm run deploy` | Build and deploy to Cloudflare |
 | `npm run check` | Type-check everything |
 | `npm test` | Run the unit tests (health insurance maths against insurer reference values) |
+| `npm run indexnow` | After a deploy is live: notify Bing and other IndexNow engines of all sitemap URLs (or pass paths: `npm run indexnow -- /taxes/tax-software`) |
 
 ## Where things live
 

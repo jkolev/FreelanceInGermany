@@ -17,6 +17,8 @@ rechecks (pending laws, the January data switch) and open site tasks.
   single file: `npx vitest run src/lib/gkv.test.ts`
 - `npm run preview` — build, then run site + Worker locally via `wrangler dev`
 - `npm run deploy` — build and `wrangler deploy` (outward-facing; don't run without being asked)
+- `npm run indexnow` — after a deploy is live, submit sitemap URLs (or given paths) to IndexNow; the key file is
+  `public/<key>.txt` (outward-facing; don't run without being asked)
 
 ## Architecture
 

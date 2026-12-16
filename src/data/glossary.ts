@@ -14,6 +14,9 @@ export interface GlossaryEntry {
 export const glossary: Record<string, GlossaryEntry> = {
   Anmeldung: { en: 'registering your address at the local citizens’ office' },
   Finanzamt: { en: 'tax office' },
+  Gesamteinkommen: { en: 'total income for social insurance: the sum of your incomes under tax law, so profit for self-employed work, not revenue' },
+  Härteausgleich: { en: 'tax relief for employees with up to 820 euros a year of other income; up to 410 euros stays tax-free' },
+  Zusammenveranlagung: { en: 'joint assessment: a married couple files one return and is taxed on half their combined income, twice' },
   Freiberufler: { en: 'liberal professional, a freelancer who does not register a trade', href: '/start/freiberufler-vs-gewerbe' },
   Gewerbe: { en: 'trade business, which must be registered with the trade office', href: '/start/freiberufler-vs-gewerbe' },
   GKV: { en: 'public health insurance system', href: '/health-insurance/public-vs-private' },
@@ -42,7 +45,7 @@ export const glossary: Record<string, GlossaryEntry> = {
   Ausländerbehörde: { en: 'foreigners authority, the local office that issues residence permits' },
   hauptberuflich: { en: 'as your main occupation, rather than on the side' },
   Versicherungspflichtgrenze: { en: 'income limit above which employees may leave public health insurance' },
-  Familienversicherung: { en: 'free public health cover for a member’s spouse and children with low own income' },
+  Familienversicherung: { en: 'free public health cover for a member’s spouse and children with low own income', href: '/questions/side-freelancing-family-insurance' },
   Künstlersozialkasse: { en: 'artists’ social insurance fund; pays about half of the contributions for artists and publicists' },
   Zusatzbeitrag: { en: 'additional contribution rate each public insurer sets on top of the general rate', href: '/health-insurance/public-cost' },
   Pflegeversicherung: { en: 'long-term care insurance, compulsory alongside health insurance' },

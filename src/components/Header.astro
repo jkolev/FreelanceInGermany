@@ -1,12 +1,14 @@
 ---
 import Icon from './Icon.astro';
 import ThemeToggle from './ThemeToggle.astro';
-import { site, hubs } from '../data/site';
+import { site } from '../data/site';
+import { getActiveHubs } from '../lib/articles';
 
 interface Props {
   current?: string;
 }
 const { current } = Astro.props;
+const hubs = await getActiveHubs();
 const nav = [
   ...hubs.map((h) => ({ href: `/${h.id}`, label: h.short, id: h.id as string })),
   { href: '/calculators', label: 'Calculators', id: 'calculators' },

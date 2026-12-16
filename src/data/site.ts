@@ -25,7 +25,7 @@ export const site = {
   turnstileSiteKey: '0x4AAAAAAGIk5Ly1NU4ARQAx',
 };
 
-export type HubId = 'health-insurance' | 'start' | 'taxes' | 'insurance' | 'banking';
+export type HubId = 'health-insurance' | 'start' | 'taxes' | 'insurance' | 'banking' | 'questions';
 
 export interface Hub {
   id: HubId;
@@ -34,7 +34,7 @@ export interface Hub {
   description: string;
   /** Two or three sentences shown under the hub heading: what matters here and what the guides cover */
   intro?: string;
-  icon: 'heart' | 'arrow' | 'doc' | 'shield' | 'card';
+  icon: 'heart' | 'arrow' | 'doc' | 'shield' | 'card' | 'question';
 }
 
 export const hubs: Hub[] = [
@@ -78,6 +78,15 @@ export const hubs: Hub[] = [
     short: 'Banking',
     description: 'Business accounts, international payments',
     icon: 'card',
+  },
+  {
+    id: 'questions',
+    title: 'Common questions',
+    short: 'Questions',
+    description: 'Real situations, answered step by step',
+    intro:
+      'Some questions cut across topics: a side gig while you are in family insurance, freelancing next to a job, selling through a platform. Each answer here takes one situation that readers ask about and walks through tax, health insurance and registration together, with links to the full guides.',
+    icon: 'question',
   },
 ];
 

@@ -1,4 +1,5 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
+import { hubs, type Hub } from '../data/site';
 
 export type Article = CollectionEntry<'articles'>;
 
@@ -8,6 +9,12 @@ export async function getArticles(filter?: (a: Article) => boolean): Promise<Art
   return all
     .filter((a) => (filter ? filter(a) : true))
     .sort((a, b) => b.data.lastChecked.valueOf() - a.data.lastChecked.valueOf());
+}
+
+/** Hubs with at least one published article, so a new hub stays hidden until its first page goes live */
+export async function getActiveHubs(): Promise<Hub[]> {
+  const used = new Set((await getArticles()).map((a) => a.data.hub));
+  return hubs.filter((h) => used.has(h.id));
 }
 
 export const articleUrl = (a: Article) => `/${a.id}`;

@@ -3,9 +3,11 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import TopicCard from '../components/TopicCard.astro';
 import GuideList from '../components/GuideList.astro';
 import NewsletterSignup from '../components/NewsletterSignup.astro';
-import { site, hubs } from '../data/site';
+import { site } from '../data/site';
 import { calculators } from '../data/calculators';
-import { getArticles } from '../lib/articles';
+import { getActiveHubs, getArticles } from '../lib/articles';
+
+const hubs = await getActiveHubs();
 
 const featured = await getArticles((a) => a.data.featured);
 const popular = (featured.length ? featured : await getArticles()).slice(0, 5);

@@ -3,11 +3,11 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
 import GuideList from '../components/GuideList.astro';
 import Icon from '../components/Icon.astro';
-import { hubs, type Hub } from '../data/site';
-import { getArticles } from '../lib/articles';
+import type { Hub } from '../data/site';
+import { getActiveHubs, getArticles } from '../lib/articles';
 
-export function getStaticPaths() {
-  return hubs.map((hub) => ({ params: { hub: hub.id }, props: { hub } }));
+export async function getStaticPaths() {
+  return (await getActiveHubs()).map((hub) => ({ params: { hub: hub.id }, props: { hub } }));
 }
 
 const { hub } = Astro.props as { hub: Hub };

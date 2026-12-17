@@ -5,7 +5,9 @@ Publish in this order. Numbers 1–10 are the launch set. Each article lives at
 
 The `questions` hub holds one page per recurring real-world situation (rewritten as a general scenario, never quoting
 the original post). Only add one when no single existing section answers it, and keep yearly figures in the main
-articles or `rates.ts` where possible. The hub stays hidden until it has a published page (`getActiveHubs()`).
+articles or `rates.ts` where possible. The hub stays hidden until it has a published page (`getActiveHubs()`). Each page opens with a
+`<Question>` block (the reader's question, paraphrased in the first person) above the `<ShortAnswer>`; the build fails
+without it.
 
 Status: `to write` · `draft` · `review` · `live`
 
@@ -42,6 +44,7 @@ Status: `to write` · `draft` · `review` · `live`
 | 29 | Getting paid by international clients: the cheapest options | banking | `international-payments` | comparison | Money transfer affiliates | to write |
 | 30 | Separating business and personal money as a freelancer | banking | `business-vs-personal` | cluster | Bank affiliates | to write |
 | 31 | Freelancing on the side while in family health insurance | questions | `side-freelancing-family-insurance` | cluster | Indirect (links to guides) | live |
+| 32 | VAT when you invoice a German agent whose client is outside the EU | questions | `vat-invoicing-agent-client-outside-eu` | cluster | Indirect (links to guides) | live |
 
 ## Every article needs
 

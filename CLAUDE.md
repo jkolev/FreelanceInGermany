@@ -34,6 +34,7 @@ builds (drafts still appear in dev) and sorts by `lastChecked`.
 
 **Build-time content guards** (the build throws, intentionally):
 - `[...slug].astro`: article body lacks `<ShortAnswer` (except `type: 'tool'`)
+- `[...slug].astro`: article in the `questions` hub lacks `<Question` (the reader's question, shown above the short answer)
 - `content.config.ts`: `sources` must have at least one entry; `description` ≤ 170 chars
 - `Term.astro`: `<Term de="…">` not found in `src/data/glossary.ts` and no `en` prop given
 - `AffiliateLink.astro`: slug not in `src/data/links.ts`

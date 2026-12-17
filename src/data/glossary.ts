@@ -116,6 +116,8 @@ export const glossary: Record<string, GlossaryEntry> = {
   Einkommensteuer: { en: 'income tax, charged on your yearly taxable income', href: '/taxes/freelancer-taxes' },
   BZSt: { en: 'Federal Central Tax Office, which issues tax IDs and VAT IDs' },
   Solidaritätszuschlag: { en: 'solidarity surcharge of 5.5% of income tax, charged only above a high threshold' },
+  Dienstleistungskommission: { en: 'service commission: a middleman buys a service in its own name for someone else and is treated as receiving and supplying it' },
+  'Steuerschuldnerschaft des Leistungsempfängers': { en: 'reverse charge: the customer, not the supplier, owes the VAT (§ 13b UStG)' },
   'Reverse-Charge-Verfahren': { en: 'reverse charge: the business client, not you, accounts for the VAT' },
   Regelbeitrag: { en: 'standard monthly pension contribution for self-employed people who must pay into the public pension' },
   Basisrente: { en: 'state-supported private pension, also called Rürup pension; contributions are tax-deductible within a yearly limit' },

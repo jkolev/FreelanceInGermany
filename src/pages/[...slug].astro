@@ -2,6 +2,7 @@
 import { render } from 'astro:content';
 import ArticleLayout from '../layouts/ArticleLayout.astro';
 import ShortAnswer from '../components/ShortAnswer.astro';
+import Question from '../components/Question.astro';
 import Term from '../components/Term.astro';
 import Callout from '../components/Callout.astro';
 import ComparisonTable from '../components/ComparisonTable.astro';
@@ -22,6 +23,7 @@ const { article } = Astro.props as { article: Article };
 const { Content, headings } = await render(article);
 // Components available in every MDX article without importing them
 const components = {
+  Question,
   ShortAnswer,
   Term,
   Callout,
@@ -37,6 +39,10 @@ const components = {
 // Every article opens with the answer: fail the build if the short answer is missing
 if (article.data.type !== 'tool' && !article.body?.includes('<ShortAnswer')) {
   throw new Error(`Article "${article.id}" has no <ShortAnswer>. Every article starts with the answer in 3–4 lines.`);
+}
+// Pages in the questions hub show the reader's question before the answer
+if (article.data.hub === 'questions' && !article.body?.includes('<Question')) {
+  throw new Error(`Article "${article.id}" is in the questions hub but has no <Question>. Put the question above the <ShortAnswer>.`);
 }
 ---
 <ArticleLayout article={article} headings={headings}>

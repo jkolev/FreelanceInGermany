@@ -100,7 +100,7 @@ const jsonLd = [
           <div>
             <dt>Long-term care insurance</dt>
             <dd>
-              {pct(gkv.careRate)} percent, or {pct(page.childlessCareRate)} percent if you are
+              {pct(gkv.careRate)} percent, or {pct(page.childlessCareRate)} percent if you are{' '}
               {gkv.careChildlessMinAge} or older without children
             </dd>
           </div>
@@ -124,13 +124,13 @@ const jsonLd = [
             amount. Income above {fmt(gkv.maxBase)} euros is not charged.
           </li>
           <li>
-            Multiply with the health insurance rate: {pct1(gkv.reducedRate)} percent without sick pay or
+            Multiply with the health insurance rate: {pct1(gkv.reducedRate)} percent without sick pay or{' '}
             {pct1(gkv.generalRate)} percent with sick pay, plus the additional rate (<em>Zusatzbeitrag</em>)
             of your insurer.
           </li>
           <li>
             Add long-term care insurance: {pct(gkv.careRate)} percent, plus {pct(gkv.careChildlessSurcharge)}
-            points if you are {gkv.careChildlessMinAge} or older without children, minus
+            points if you are {gkv.careChildlessMinAge} or older without children, minus{' '}
             {pct(gkv.careDiscountPerChild)} points for each child from the second to the fifth.
           </li>
         </ol>
@@ -202,14 +202,14 @@ const jsonLd = [
         </p>
         <p class="callout">
           <strong>Low profit, high share.</strong> A profit of {fmtInt(page.lowIncome)} euros per month is charged as if it
-          were {fmt(gkv.minBase)} euros. You pay {fmt(low.total)} euros, which is
+          were {fmt(gkv.minBase)} euros. You pay {fmt(low.total)} euros, which is{' '}
           {pct1(low.shareOfIncome ?? 0)} percent of your actual profit.
         </p>
 
         <h2 id="sick-pay">Sick pay: with or without?</h2>
         <p>
           The general rate of {pct1(gkv.generalRate)} percent includes a statutory claim to sick pay
-          (<em>Krankengeld</em>) from the 43rd day of illness. The reduced rate of
+          (<em>Krankengeld</em>) from the 43rd day of illness. The reduced rate of{' '}
           {pct1(gkv.reducedRate)} percent has no such claim and is {pct1(gkv.generalRate - gkv.reducedRate)}
           percentage points cheaper, which is {fmt(page.sickPayDiff)} euros per month at a profit
           of {example} euros.
@@ -274,28 +274,32 @@ const jsonLd = [
 
         <h2 id="next-year">What changes in {next.year}</h2>
         <p>
-          Several values change in {next.year}. These are set (as of {page.lastCheckedLabel}); the change to
-          long-term care insurance is still being decided:
+          Several values change in {next.year}. All of them are set:
         </p>
         <ul>
           <li>
             The maximum income base rises from {fmt(gkv.maxBase)} to {fmt(next.maxBase)} euros per month.
-            At the reduced rate and the average additional rate, that adds about
+            At the reduced rate and the average additional rate, that adds about{' '}
             {fmt(next.healthAtCapIncrease)} euros per month to the health insurance contribution of high
-            earners, before any change in long-term care insurance.
+            earners.
           </li>
           <li>
             The reference value (<em>Bezugsgröße</em>) rises to {fmtInt(next.bezugsgroesse)} euros,
-            so the minimum income base becomes {fmt(next.minBase)} euros. That adds about
+            so the minimum income base becomes {fmt(next.minBase)} euros. That adds about{' '}
             {fmt(next.healthAtMinIncrease)} euros to the minimum health insurance contribution.
           </li>
           <li>
-            Experts estimate that the average additional rate stays at {pct1(next.avgAdditionalRate)} percent. The official figure
-            is published in November, and your insurer sets its own rate.
+            The official average additional rate stays at {pct1(next.avgAdditionalRate)} percent. Your insurer
+            sets its own rate, often in December.
           </li>
-          <li>Changes to long-term care insurance are still being decided.</li>
+          <li>
+            Long-term care insurance: the ceiling rises with the health ceiling to {fmt(next.careMaxBase)} euros,
+            and the surcharge for people {gkv.careChildlessMinAge} or older without children rises from{' '}
+            {pct(gkv.careChildlessSurcharge)} to {pct(next.careChildlessSurcharge)} points, a total of{' '}
+            {pct(gkv.careRate + next.careChildlessSurcharge)} percent. The care rate itself stays at {pct(gkv.careRate)} percent.
+          </li>
         </ul>
-        <p>This page will be updated with the final {next.year} values.</p>
+        <p>The calculator switches to the {next.year} values in January.</p>
 
         <h2 id="tax">Taxes: can you deduct the contributions?</h2>
         <p>

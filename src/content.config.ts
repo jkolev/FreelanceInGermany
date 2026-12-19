@@ -21,6 +21,10 @@ const articles = defineCollection({
     faq: z
       .array(z.object({ question: z.string(), answer: z.string() }))
       .default([]),
+    /** Dated notes on what was re-checked or changed, shown as "Update history" at the end of the article */
+    updates: z
+      .array(z.object({ date: z.coerce.date(), note: z.string() }))
+      .default([]),
     featured: z.boolean().default(false),
     draft: z.boolean().default(false),
   }),

@@ -76,7 +76,8 @@ export const gkv: GkvRates = {
  * Cap and Bezugsgröße: Sozialversicherungsrechengrößen-Verordnung 2027, approved by the Bundesrat on 20 Nov 2026
  * (BR-Drs. 576/26), in force from 1 Jan 2027.
  * Average additional rate: set by the health ministry on 30 Oct 2026 (2.9%, unchanged).
- * Long-term care changes for 2027 are still being decided, so they are left out on purpose.
+ * Care: Pflegeneuordnungsgesetz, Bundesrat no objection on 18 Dec 2026 (BR-Drs. 727/26): § 55 SGB XI care ceiling = health
+ * ceiling (§ 223 (4) SGB V), childless surcharge 0.6 → 0.9, both from 1 Jan 2027. Care rate stays 3.6%.
  * Replace this block with a real GkvRates object once everything is final, then switch `gkv` to it in January.
  */
 export const gkvNext = {
@@ -85,5 +86,7 @@ export const gkvNext = {
   bezugsgroesse: 4130,
   minBase: 1376.67,
   maxBase: 6375,
+  careMaxBase: 6375,
+  careChildlessSurcharge: 0.9,
   avgAdditionalRate: 2.9,
 };

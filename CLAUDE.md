@@ -76,5 +76,6 @@ sources (law texts on gesetze-im-internet.de, BGBl., official bodies) before an 
   CSS variables in `src/styles/global.css` (`@theme inline`), which handle light/dark. Don't hardcode colors. Dark mode
   follows the OS unless overridden by `data-theme` on `<html>` (set by `ThemeToggle`).
 - **Article conventions**: comparison tables put options in columns, attributes in rows, ending with a "Best for" row;
-  set `hasAffiliateLinks: true` when linking through `/go/…`; update `lastChecked` when facts are re-checked.
+  set `hasAffiliateLinks: true` when linking through `/go/…`; update `lastChecked` when facts are re-checked, and add a dated entry to `updates` in the frontmatter saying what was
+  checked or changed (rendered as "Update history" at the end of the article).
 - Security headers and asset caching live in `public/_headers`.

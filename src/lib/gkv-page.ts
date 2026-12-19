@@ -78,6 +78,8 @@ export function buildGkvPage() {
     minBase: gkvNext.minBase,
     bezugsgroesse: gkvNext.bezugsgroesse,
     avgAdditionalRate: gkvNext.avgAdditionalRate,
+    careMaxBase: gkvNext.careMaxBase,
+    careChildlessSurcharge: gkvNext.careChildlessSurcharge,
     healthAtCapIncrease: round2(capNext - capNow),
     healthAtMinIncrease: round2(minNext - minNow),
   };

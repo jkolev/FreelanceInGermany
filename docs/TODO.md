@@ -12,31 +12,28 @@ Bundestag/Bundesrat documents, official bodies) before publishing.
   - [ ] Optional: once published in the BGBl., add the citation as a source on freelancer-numbers.
 - [ ] **Care reform** (Pflegeneuordnungsgesetz): note the Bundesrat's first-round opinion of 20 November (no decision).
 
-## December 2026: bills that should pass before 1 January
+## December 2026: bills that should pass before 1 January (checked 2026-12-19)
 
-Check DIP (dip.bundestag.de) for each. If a bill passed, check the final text, because committee changes are common.
-
-- [ ] **Einkommensteuerreformgesetz 2027** (BT-Drs. 21/8235): allowance €12,564, 42% from €70,601, 45% from
-      €250,000, 47% from €280,000, child allowance €10,056.
-  - [ ] `freelancer-numbers.mdx`: tariff table "(bill)", the Callout "The 2027 tariff is not law yet", the FAQ.
-  - [ ] `taxes/freelancer-taxes.mdx`: paragraph "For 2027, a draft law would raise the allowance…".
-- [ ] **Pflegeneuordnungsgesetz** (BT-Drs. 21/8869; planned Bundestag vote 11 December, Bundesrat 18 December):
-      care ceiling €6,075 → €6,375, childless surcharge 0.6 → 0.9 points.
-  - [ ] `freelancer-numbers.mdx`: care rows, the euro example, the paragraph about the two ceilings, status row.
-  - [ ] `src/data/rates.ts`: `careMaxBase` and `careChildlessSurcharge` for 2027.
-  - [ ] Health insurance articles and the calculator page, wherever they mention care for 2027.
-- [ ] **Jahressteuergesetz 2026** (BT-Drs. 21/8283): interest on back taxes 0.15% → 0.3% a month from 2027.
-  - [ ] `freelancer-numbers.mdx` (last paragraph) and `taxes/tax-prepayments.mdx` (FAQ and section on interest).
-- [ ] **Founders' monthly VAT returns** (§ 18 (2) S. 6 UStG): check whether the suspension was extended past 2026.
-  - [ ] `taxes/vat-returns.mdx` (Callout), `taxes/freelancer-taxes.mdx`, `freelancer-numbers.mdx` (Callout).
-- [ ] **Compulsory pension insurance for new self-employed people** (BMAS draft "Erstes ASK-Umsetzungsgesetz" of
-      27 November 2026; cabinet planned for 9 or 16 December). Check the cabinet decision and the bill text: start date,
-      protection for existing freelancers, exceptions. Update `insurance/pension.mdx` (Callout),
-      `insurance/which-insurance.mdx` (pension section), and consider `start/become-a-freelancer.mdx`.
-- [ ] **Pension contribution rate 2027**: confirm 18.6% (Beitragssatzverordnung). If it changes, recalculate every
-      pension amount in `freelancer-numbers.mdx`.
-- [ ] **Insurers' own additional rates** for 2027 (most announce in December): check the example insurers named in
-      the health insurance articles.
+- [x] **Pflegeneuordnungsgesetz**: Bundestag 11 Dec, Bundesrat no objection 18 Dec (BR-Drs. 727/26 (B)). Final text:
+      care ceiling = health ceiling (€6,375), childless surcharge 0.9 from 1 Jan 2027; new § 55c SGB XI: 0.52-point
+      care surcharge for co-insured spouses from 1 Jan 2028 (same exceptions as § 242b SGB V). Pages, `rates.ts`
+      (`gkvNext`) and the calculator updated.
+  - [ ] Once promulgated, add the BGBl. citation as a source on freelancer-numbers and public-cost.
+- [x] **Jahressteuergesetz 2026**: Bundesrat consent 18 Dec (BR-Drs. 693/26 (B)); § 238 (1a) AO 0.3% a month from
+      1 Jan 2027. freelancer-numbers and tax-prepayments updated.
+  - [ ] Once promulgated, add the BGBl. citation.
+- [x] **Founders' monthly VAT returns**: not extended (§ 18 (2) S. 6 UStG still says 2021 to 2026; JStG 2026 leaves
+      it out). vat-returns, freelancer-taxes, freelancer-numbers, tax-registration-questionnaire updated.
+- [x] **Pension contribution rate 2027**: 18.6% (BGBl. 2026 I Nr. 375). freelancer-numbers and pension updated.
+- [x] **Insurers' own additional rates**: no article text depends on a named insurer's rate; insurer tables are only
+      sources. New 2027 tables come with the January switch.
+- [ ] **Einkommensteuerreformgesetz 2027** (BT-Drs. 21/8235): NOT passed in 2026. Coalition expects a vote in January
+      2027, possibly retroactive to 1 Jan; first Bundestag sitting week from 11 January. Wording updated on
+      freelancer-numbers and freelancer-taxes. When it passes, check the final figures (allowance €12,564, 42% from
+      €70,601, 45% from €250,000, 47% from €280,000) and update `src/data/income-tax.ts` and its tests.
+- [ ] **Compulsory pension insurance for new self-employed people** (Erstes ASK-Umsetzungsgesetz): cabinet decision
+      postponed to 2027 on 8 Dec, no new date. pension, which-insurance and disability updated. Re-check in January,
+      especially the cut-off date for existing freelancers (31 Dec 2026 in the draft).
 
 ## January 2027: yearly data switch
 
@@ -76,7 +73,7 @@ Check DIP (dip.bundestag.de) for each. If a bill passed, check the final text, b
       screenshot later (see "Open tasks" in `ARTICLES.md`).
 - [ ] **Contact form**: configured 2026-11-19 (site key, both secrets, addresses). Send a test message through the
       live form after the next deploy; if it fails, check the Worker logs in the Cloudflare dashboard for the Brevo error.
-- [ ] **Empty hubs** (insurance, banking): add `noindex` or hide them until they have articles.
+- [x] **Empty hubs**: solved by `getActiveHubs()` (hubs without a published article are hidden and not built).
 - [ ] **Search engines**: Google Search Console and Bing Webmaster Tools, submit `sitemap-index.xml`.
 - [ ] **Affiliate programs** (Accountable and Norman done). Join the ones mentioned in published comparisons, then send
       the links so they can go into `src/data/links.ts` and get provider cards:

@@ -52,9 +52,11 @@ if (data.faq.length) {
   });
 }
 
+const updates = [...data.updates].sort((a, b) => b.date.valueOf() - a.date.valueOf());
 const tocExtra = [
   ...(data.faq.length ? [{ slug: 'faq', text: 'Questions' }] : []),
   ...(data.sources.length ? [{ slug: 'sources', text: 'Sources' }] : []),
+  ...(updates.length ? [{ slug: 'updates', text: 'Update history' }] : []),
 ];
 ---
 <BaseLayout title={data.title} description={data.description} current={hub.id} jsonLd={jsonLd} ogType="article">
@@ -74,7 +76,10 @@ const tocExtra = [
         <span>By <a href={site.author.url} class="font-semibold">{site.author.name}</a></span>
       </span>
       <span aria-hidden="true" class="hidden sm:inline">·</span>
-      <span>Last checked <time datetime={data.lastChecked.toISOString().slice(0, 10)}>{formatDate(data.lastChecked)}</time></span>
+      <span>
+        Last checked <time datetime={data.lastChecked.toISOString().slice(0, 10)}>{formatDate(data.lastChecked)}</time>
+        {updates.length > 0 && <>{' '}(<a href="#updates" class="text-muted">update history</a>)</>}
+      </span>
       {
         data.readingMinutes && (
           <>
@@ -149,6 +154,26 @@ const tocExtra = [
                   <a href={s.url} rel="noopener" target="_blank">
                     {s.title}
                   </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )
+      }
+
+      {
+        updates.length > 0 && (
+          <section class="mt-12">
+            <h2 id="updates" class="m-0 mb-3 text-[22px] leading-snug font-bold">
+              Update history
+            </h2>
+            <ul class="m-0 mb-10 list-none p-0 text-base text-ink-2">
+              {updates.map((u) => (
+                <li class="mb-3 border-l-2 border-line pl-4">
+                  <time datetime={u.date.toISOString().slice(0, 10)} class="block text-sm font-semibold text-ink">
+                    {formatDate(u.date)}
+                  </time>
+                  {u.note}
                 </li>
               ))}
             </ul>

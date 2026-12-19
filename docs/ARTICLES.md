@@ -51,7 +51,8 @@ Status: `to write` · `draft` · `review` · `live`
 - A `<ShortAnswer>` at the top and at least one source (the build fails without them; type `tool` is exempt from the
   short answer)
 - No `[VERIFY: …]` notes left before you set `draft: false`; check each against a primary source and add it to `sources`
-- `lastChecked` date in the frontmatter, updated whenever you re-check the facts
+- `lastChecked` date in the frontmatter, updated whenever you re-check the facts, plus a short dated `updates` entry
+  saying what was checked or changed (shown as "Update history")
 - German terms added to `src/data/glossary.ts` and used with `<Term de="…" />`
 - A "Best for" row in every comparison table
 - `hasAffiliateLinks: true` when the page links through `/go/…`

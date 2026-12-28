@@ -38,6 +38,11 @@ Bundestag/Bundesrat documents, official bodies) before publishing.
 
 ## January 2027: yearly data switch
 
+- [ ] **On 1 January:** merge the `jan-2027` branch (sick pay wait, ELSTER default delivery, founders' monthly VAT
+      returns, Altersvorsorgedepot, income-proof deadline rewritten as current fact) and deploy. Its `lastChecked` and
+      `updates` entries are dated 2027-01-01; adjust them if you merge later. Then check whether VAT notices now also go
+      to ELSTER (`taxes/freelancer-taxes.mdx` still says they come by post).
+
 - [ ] `src/data/rates.ts`: make 2027 the current `gkv` object (with `lastChecked`), update `gkvSources` to the 2027
       pages (TK Rechengrößen 2027, an insurer's 2027 table for voluntary members), then reset `gkvNext` for 2028.
 - [ ] `src/lib/gkv.test.ts`: new reference cases from a 2027 insurer table. Run `npm test`.

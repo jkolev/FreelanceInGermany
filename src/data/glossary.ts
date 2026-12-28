@@ -133,6 +133,7 @@ export const glossary: Record<string, GlossaryEntry> = {
   Chancenkarte: { en: 'opportunity card: a residence permit for looking for work, which does not allow self-employment' },
   'Blaue Karte EU': { en: 'EU Blue Card, a residence permit for highly qualified employees' },
   Rentenversicherung: { en: 'public pension insurance' },
+  Geringfügigkeitsgrenze: { en: 'minijob limit: 603 euros a month in 2026, 633 euros in 2027; also the limit for small self-employed activities in the pension insurance' },
   Statusfeststellungsverfahren: { en: 'status procedure at the German pension insurance that decides whether you are self-employed or an employee' },
   Altersvorsorgedepot: { en: 'state-supported pension savings account, available from 2027, also for self-employed people' },
   Versorgungswerk: { en: 'professional pension scheme for regulated professions such as doctors, lawyers and architects' },

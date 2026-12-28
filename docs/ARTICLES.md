@@ -40,7 +40,7 @@ Status: `to write` · `draft` · `review` · `live`
 | 25 | Liability insurance for freelancers: personal and professional | insurance | `liability` | comparison | Insurance affiliates | to write |
 | 26 | Disability insurance for freelancers (Berufsunfähigkeit) | insurance | `disability` | cluster | Broker referrals | live |
 | 27 | Pension options for freelancers: public, Rürup and private | insurance | `pension` | cluster | Pension product affiliates | live |
-| 28 | Mandatory pension insurance for some self-employed (teachers, coaches) | insurance | `mandatory-pension` | cluster | Insurance affiliates | to write |
+| 28 | Mandatory pension insurance for some self-employed (teachers, coaches) | insurance | `mandatory-pension` | cluster | Insurance affiliates | live |
 | 29 | Getting paid by international clients: the cheapest options | banking | `international-payments` | comparison | Money transfer affiliates | to write |
 | 30 | Separating business and personal money as a freelancer | banking | `business-vs-personal` | cluster | Bank affiliates | to write |
 | 31 | Freelancing on the side while in family health insurance | questions | `side-freelancing-family-insurance` | cluster | Indirect (links to guides) | live |

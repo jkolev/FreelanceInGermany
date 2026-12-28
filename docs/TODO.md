@@ -9,7 +9,7 @@ Bundestag/Bundesrat documents, official bodies) before publishing.
 - [x] **2027 social insurance figures** approved by the Bundesrat on 20 November 2026 (BR-Drs. 576/26 Beschluss).
       Updated freelancer-numbers, sick-pay, health-insurance/freelancers, public-cost, the calculator page and
       `rates.ts` (`gkvNext`).
-  - [ ] Optional: once published in the BGBl., add the citation as a source on freelancer-numbers.
+  - [x] Published in BGBl. 2026 I Nr. 387 (18 Dec 2026); cited on freelancer-numbers, public-cost, freelancers.
 - [ ] **Care reform** (Pflegeneuordnungsgesetz): note the Bundesrat's first-round opinion of 20 November (no decision).
 
 ## December 2026: bills that should pass before 1 January (checked 2026-12-19)
@@ -18,10 +18,11 @@ Bundestag/Bundesrat documents, official bodies) before publishing.
       care ceiling = health ceiling (€6,375), childless surcharge 0.9 from 1 Jan 2027; new § 55c SGB XI: 0.52-point
       care surcharge for co-insured spouses from 1 Jan 2028 (same exceptions as § 242b SGB V). Pages, `rates.ts`
       (`gkvNext`) and the calculator updated.
-  - [ ] Once promulgated, add the BGBl. citation as a source on freelancer-numbers and public-cost.
+  - [ ] Once promulgated, add the BGBl. citation as a source on freelancer-numbers and public-cost. Not yet in the
+        BGBl. on 28 Dec 2026 (checked up to Nr. 431); it must be published by 31 Dec to start on 1 Jan.
 - [x] **Jahressteuergesetz 2026**: Bundesrat consent 18 Dec (BR-Drs. 693/26 (B)); § 238 (1a) AO 0.3% a month from
       1 Jan 2027. freelancer-numbers and tax-prepayments updated.
-  - [ ] Once promulgated, add the BGBl. citation.
+  - [x] Published in BGBl. 2026 I Nr. 408 (22 Dec 2026); cited on freelancer-numbers, tax-prepayments, vat-returns.
 - [x] **Founders' monthly VAT returns**: not extended (§ 18 (2) S. 6 UStG still says 2021 to 2026; JStG 2026 leaves
       it out). vat-returns, freelancer-taxes, freelancer-numbers, tax-registration-questionnaire updated.
 - [x] **Pension contribution rate 2027**: 18.6% (BGBl. 2026 I Nr. 375). freelancer-numbers and pension updated.
